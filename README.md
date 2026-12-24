@@ -354,3 +354,5 @@ Usa `Invoke-RestMethod` en lugar de `curl` si el alias de PowerShell te da probl
 
 El código del repositorio puede publicarse sin incluir los pesos del modelo.
 Asegúrate de respetar la licencia del modelo GGUF que utilices.
+
+**Responsable de este fork** [David (@david2526IA)](https://github.com/david2526IA)
